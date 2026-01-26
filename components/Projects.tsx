@@ -8,7 +8,7 @@ const projects = [
     description:
       "A modern and responsive coffee shop website featuring a clean user interface and smooth micro-interactions.",
     tags: ["HTML5", "CSS3", "JavaScript"],
-    image: "/project/coffee-Shop.png",
+    image: "/project/coffee-shop.png",
     link: "https://baraaprtm.github.io/Coffee-Shop/",
     github: "https://github.com/baraaprtm/Coffee-Shop",
   },
